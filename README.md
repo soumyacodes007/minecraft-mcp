@@ -1,6 +1,6 @@
 # ⛏️ Minecraft MCP Server — AI-Powered Minecraft Agent
 
-> **Built by [Soumyadip Debnath](https://github.com/soumyadeo), AI/ML Lead**
+> **Built by [Soumyadeep](https://github.com/soumyacodes007), AI/ML Lead**
 
 
 ---
